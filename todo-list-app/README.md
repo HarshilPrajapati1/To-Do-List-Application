@@ -29,10 +29,16 @@ Responsive Design
 ## Project Structure
 
 
+## Project Structure
+
+```text
 todo-list-app/
+│
 ├── public/
+│
 ├── src/
 │   ├── assets/
+│   │
 │   ├── components/
 │   │   ├── Navbar.jsx
 │   │   ├── Sidebar.jsx
@@ -43,16 +49,21 @@ todo-list-app/
 │   │   ├── SearchBar.jsx
 │   │   ├── FilterBar.jsx
 │   │   └── ConfirmDialog.jsx
+│   │
 │   ├── pages/
 │   │   ├── Dashboard.jsx
 │   │   └── Tasks.jsx
+│   │
 │   ├── hooks/
 │   │   └── useLocalStorage.js
+│   │
 │   ├── utils/
 │   │   └── taskHelpers.js
+│   │
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── index.css
+│
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -60,6 +71,7 @@ todo-list-app/
 ├── eslint.config.js
 ├── .gitignore
 └── README.md
+```
 
 ## Installation and Setup
 
